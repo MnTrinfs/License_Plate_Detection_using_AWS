@@ -1,6 +1,6 @@
 <h1 align="center">
   <br>
-  <a><img src="https://i.postimg.cc/BQj3wKwq/License-Plate-Logo-Black.png" alt="Logo" width="200"></a>
+  <a><img src="./My_Website/img/LicensePlateLogo_Black.png" alt="Logo" width="200"></a>
   <br>
   <h3 align="center">License_Plate_Detection_using_AWS</h3>
 </h1>
