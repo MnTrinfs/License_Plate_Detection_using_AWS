@@ -6,14 +6,14 @@
 </h1>
 <p align="center">My graduation project, making license plate detection website using AWS services</p>
 
-[![Capture2.png](https://i.postimg.cc/BvQqqVn0/Capture2.png)](https://postimg.cc/JsvwxKX6)
+![Capture2.png](./img/Screenshot.png)
 
 ## Demo
 * Video: https://youtu.be/u93_ozLqg-s 
 * Website: http://license-plate-bucket-mntri.s3-website-ap-southeast-2.amazonaws.com/
 
 ## Diagram
-![Diagram.png](./Diagram.png)
+![Diagram.png](./img/Diagram.png)
 ### 1. Load Static Website
 1. **User Requests Web App** – The User / Camera accesses the application via `Amazon CloudFront` (for fast content delivery).
 2. **Fetch Web Assets** – `Amazon CloudFront` retrieves the static website files from `Amazon S3 (Static Web)` and serves them back to the user.
