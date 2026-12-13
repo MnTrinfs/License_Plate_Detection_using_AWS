@@ -13,7 +13,7 @@
 * Website: http://license-plate-bucket-mntri.s3-website-ap-southeast-2.amazonaws.com/
 
 ## Diagram
-![Diagram.png](./Diagram.png)
+![Diagram.png](./img/Diagram.png)
 1. **User Upload** – The user uploads an image through the front-end interface. In the second diagram, this request passes through `Amazon CloudFront` (for content delivery) and `Amazon API Gateway` (to manage and route the API call).
 2. **Store in S3** – The image is stored in an `Amazon S3 Bucket`.
 3. **Trigger Lambda** – The upload event automatically triggers an `AWS Lambda` function.
